@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>御玺法尔 4 楼｜V10 十万美元美术馆策展级全店 10 视角看图器（¥1,980极限 / ¥2,980满血）</title>
+<title>御玺法尔 4 楼｜V10.4 全店实景效果图 · 漫游视频 · ¥2,980 完整购买施工指南</title>
 <style>
   :root {
     --bg: #F5F1E8;
@@ -14,24 +14,27 @@
     --sage-soft: #E6F0E8;
     --amber: #B56E25;
     --amber-soft: #FFF4E5;
+    --warn: #9E3D2F;
+    --warn-soft: #FDF0ED;
     --border: #D9D2C3;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
   body {
     background: var(--bg);
     color: var(--ink);
-    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
-    line-height: 1.55;
-    padding-bottom: 64px;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    line-height: 1.6;
+    padding-bottom: 72px;
   }
   .topbar {
     position: sticky;
     top: 0;
-    z-index: 50;
-    background: rgba(245, 241, 232, 0.95);
+    z-index: 60;
+    background: rgba(245, 241, 232, 0.96);
     backdrop-filter: blur(10px);
     border-bottom: 1.5px solid var(--border);
-    padding: 13px 22px;
+    padding: 12px 18px;
   }
   .topbar-inner {
     max-width: 1220px;
@@ -42,13 +45,13 @@
     justify-content: space-between;
     gap: 10px;
   }
-  .brand h1 { font-size: 19px; font-weight: 800; color: #1B2E22; }
-  .brand p { font-size: 12.4px; color: var(--muted); margin-top: 2px; }
-  .pills { display: flex; flex-wrap: wrap; gap: 7px; }
+  .brand h1 { font-size: 18px; font-weight: 800; color: #1B2E22; }
+  .brand p { font-size: 12.2px; color: var(--muted); margin-top: 2px; }
+  .pills { display: flex; flex-wrap: wrap; gap: 6px; }
   .pill {
-    padding: 5px 11px;
+    padding: 4px 10px;
     border-radius: 999px;
-    font-size: 12px;
+    font-size: 11.8px;
     font-weight: 700;
     background: var(--sage-soft);
     color: #1F472F;
@@ -73,10 +76,11 @@
     border-radius: 6px;
     transition: all .15s;
   }
+  .nav-strip a.primary { background: var(--sage); color: #FFF; border-color: var(--sage); }
   .nav-strip a:hover { background: var(--sage); color: #FFF; border-color: var(--sage); }
 
-  .wrap { max-width: 1220px; margin: 20px auto 0; padding: 0 20px; display: flex; flex-direction: column; gap: 26px; }
-  .summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 13px; }
+  .wrap { max-width: 1220px; margin: 18px auto 0; padding: 0 16px; display: flex; flex-direction: column; gap: 24px; }
+  .summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
   .sum-card { background: var(--card); border: 1.5px solid var(--border); border-radius: 12px; padding: 14px 16px; }
   .sum-card h3 { font-size: 14px; font-weight: 800; color: var(--sage); margin-bottom: 5px; }
   .sum-card p { font-size: 12.6px; color: #36453C; }
@@ -89,7 +93,7 @@
     box-shadow: 0 6px 24px rgba(28, 44, 34, 0.06);
   }
   .zone-head {
-    padding: 15px 22px 11px;
+    padding: 15px 20px 11px;
     border-bottom: 1px solid #ECE6D9;
     display: flex;
     flex-wrap: wrap;
@@ -97,12 +101,34 @@
     align-items: baseline;
     gap: 8px;
   }
-  .zone-head h2 { font-size: 17px; font-weight: 800; color: #1C3124; }
-  .zone-tag { font-size: 12px; font-weight: 700; color: #214B31; background: var(--sage-soft); padding: 3px 10px; border-radius: 6px; }
+  .zone-head h2 { font-size: 16.5px; font-weight: 800; color: #1C3124; }
+  .zone-tag { font-size: 11.8px; font-weight: 700; color: #214B31; background: var(--sage-soft); padding: 3px 10px; border-radius: 6px; }
   .zone-tag.hot { background: var(--amber-soft); color: #8A4A0B; }
-  .zone-desc { padding: 10px 22px 13px; font-size: 13px; color: #394A40; background: #FCFBF6; border-bottom: 1px solid #EFEAE0; }
+  .zone-desc { padding: 10px 20px 13px; font-size: 13px; color: #394A40; background: #FCFBF6; border-bottom: 1px solid #EFEAE0; }
   .zone-desc strong { color: #1E3D2A; }
 
+  /* Video showcase */
+  .video-hero-wrap { padding: 16px 20px 20px; background: #1B231E; }
+  .video-hero-wrap video { width: 100%; max-height: 540px; border-radius: 10px; display: block; background: #0F1411; }
+  .video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+    padding: 16px 20px 20px;
+    background: #FAF7F0;
+  }
+  .vid-item {
+    background: #FFF;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .vid-item video { width: 100%; display: block; background: #161D19; aspect-ratio: 16/9; }
+  .vid-cap { padding: 9px 12px; }
+  .vid-cap h4 { font-size: 13.5px; font-weight: 800; color: #1E3628; }
+  .vid-cap p { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+  /* Compare slider */
   .compare-stage {
     position: relative;
     width: 100%;
@@ -119,16 +145,16 @@
   .divider-line { position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; background: #FFFDF8; box-shadow: 0 0 12px rgba(0,0,0,0.45); pointer-events: none; transform: translateX(-50%); }
   .handle-knob {
     position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
-    width: 44px; height: 44px; border-radius: 50%; background: #FFFDF8; border: 2.5px solid var(--sage);
+    width: 42px; height: 42px; border-radius: 50%; background: #FFFDF8; border: 2.5px solid var(--sage);
     box-shadow: 0 4px 14px rgba(0,0,0,0.35); display: flex; align-items: center; justify-content: center;
     font-size: 14px; font-weight: 800; color: var(--sage); pointer-events: none;
   }
   .badge-corner {
-    position: absolute; top: 14px; padding: 5px 12px; border-radius: 6px;
-    font-size: 12px; font-weight: 800; pointer-events: none; backdrop-filter: blur(6px);
+    position: absolute; top: 12px; padding: 4px 10px; border-radius: 6px;
+    font-size: 11.8px; font-weight: 800; pointer-events: none; backdrop-filter: blur(6px);
   }
-  .badge-before { left: 14px; background: rgba(28, 32, 30, 0.78); color: #FFF; }
-  .badge-after { right: 14px; background: rgba(45, 96, 66, 0.88); color: #FFF; }
+  .badge-before { left: 12px; background: rgba(28, 32, 30, 0.78); color: #FFF; }
+  .badge-after { right: 12px; background: rgba(45, 96, 66, 0.88); color: #FFF; }
   .stage-bar {
     display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
     padding: 9px 18px; background: #F4F0E5; border-top: 1px solid #E4DEC9; font-size: 12px; color: var(--muted);
@@ -140,312 +166,548 @@
   }
   .stage-btns button:hover { background: var(--sage); color: #FFF; border-color: var(--sage); }
   .plan-img { display: block; width: 100%; height: auto; background: #FFF; }
-  table.bom { width: 100%; border-collapse: collapse; font-size: 13px; }
-  table.bom th, table.bom td { padding: 9px 12px; border-bottom: 1px solid #EAE4D7; text-align: left; }
-  table.bom th { background: #EDF3EE; color: #1E412C; font-weight: 800; }
-  table.bom tr:last-child td { font-weight: 800; background: #F5F1E6; color: #1B3B27; }
-  .num { text-align: right !important; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  /* 12-item buying cards */
+  .bom-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 14px;
+    padding: 16px 20px 20px;
+  }
+  .bom-card {
+    background: #FFFDF9;
+    border: 1.5px solid #E2DBC9;
+    border-radius: 12px;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .bom-card.hl { border-color: #88AE96; background: #F8FBF8; }
+  .bom-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .bom-title { font-size: 14.5px; font-weight: 800; color: #193123; }
+  .bom-price { font-size: 15px; font-weight: 900; color: #245B3B; white-space: nowrap; }
+  .bom-sub { font-size: 12px; color: var(--muted); }
+  .bom-list { list-style: none; display: flex; flex-direction: column; gap: 5px; font-size: 12.6px; color: #2E3D34; }
+  .bom-list li strong { color: #1F472F; }
+  .bom-list li.warn-li strong { color: var(--warn); }
+
+  .redline-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+    padding: 0 20px 20px;
+  }
+  .rl-box { background: var(--warn-soft); border: 1px solid #E7B8AF; border-radius: 10px; padding: 13px 15px; font-size: 12.6px; }
+  .rl-box.ok { background: var(--sage-soft); border-color: #9CC0A9; }
+  .rl-box h4 { font-size: 13.5px; font-weight: 800; margin-bottom: 6px; color: #7C2B20; }
+  .rl-box.ok h4 { color: #1C472D; }
+  .rl-box ul { padding-left: 16px; display: flex; flex-direction: column; gap: 4px; }
+
+  .guide-actions { display: flex; flex-wrap: wrap; gap: 10px; padding: 14px 20px; background: #F5F1E6; border-bottom: 1px solid #E4DEC9; align-items: center; }
+  .btn-link {
+    display: inline-block; text-decoration: none; font-size: 13px; font-weight: 800;
+    padding: 7px 14px; border-radius: 8px; background: var(--sage); color: #FFF;
+  }
+  .btn-link.outline { background: #FFF; color: var(--sage); border: 1.5px solid var(--sage); }
 </style>
 </head>
 <body>
 <div class="topbar">
   <div class="topbar-inner">
     <div class="brand">
-      <h1>御玺法尔 4 楼开放式岛厅｜V10 十万美元美术馆策展级 · 全店 10 视角看图器</h1>
-      <p>V10 策展级终版（4 大十万美元艺术核武器 × 100% 原结构零拆改 × 实眼验收真 2K 成图）</p>
+      <h1>御玺法尔 4 楼开放式岛厅｜V10.4 全景效果图 · 漫游视频 · ¥2,980 购买施工全案</h1>
+      <p>重庆天和里 4F · 不拆改 · 零破顶 · 全立面顶面 B1 阻燃 · 12 项真实行情实付 ¥2,980（免翻墙直开）</p>
     </div>
     <div class="pills">
-      <span class="pill">全维方案核验：5/5 通过</span>
-      <span class="pill amber">双轨预算：¥1,980极限 / ¥2,980满血</span>
-      <span class="pill">48h 0元清场实拍验真</span>
+      <span class="pill amber">总账严锁：¥2,980（≤ ¥3,000）</span>
+      <span class="pill">1688 ¥1,010 · 本地 ¥570 · 拼多多 ¥1,400</span>
+      <span class="pill">48h 0元清场先验真</span>
     </div>
   </div>
   <div class="nav-strip">
-    <a href="#plan150">📐 1:50 平面施工图</a>
-    <a href="#z1">01 护栏 1.1m 窄带</a>
-    <a href="#z2">02 正门全景(统一终版)</a>
-    <a href="#z3">03 精油岛台近景(同景)</a>
-    <a href="#z4">04 双联黑架+去霍金斯图</a>
-    <a href="#z5">05 45° 妈妈无味护甲</a>
-    <a href="#z6">06 暖茶壶+软坐垫茶桌</a>
-    <a href="#z7">07 艾灸床双纱舱(补齐!)</a>
-    <a href="#z8">08 艾灸书架(关蓝白灯墙)</a>
-    <a href="#z9">09 扶梯弯轨白纱躺椅舱</a>
+    <a class="primary" href="#videos">🎬 全景与分区域视频</a>
+    <a class="primary" href="#bom12">🛒 12 项购买施工卡</a>
+    <a class="primary" href="#buying-poster">🖼️ 3600px 购买全景图</a>
+    <a href="#plan150">📐 1:50 平面图</a>
+    <a href="#z1">01 外护栏画廊</a>
+    <a href="#z2">02 正门入口</a>
+    <a href="#z3">03 精油闻香吧</a>
+    <a href="#z4">04 双联黑架</a>
+    <a href="#z5">05 护甲角</a>
+    <a href="#z6">06 禅意茶桌</a>
+    <a href="#z7">07 艾灸床静音区</a>
+    <a href="#z8">08 艾灸书架</a>
+    <a href="#z9">09 扶梯躺椅角</a>
     <a href="#z10">10 水吧去杂</a>
-    <a href="#bom">💰 ¥1,980 / ¥2,980 双轨表</a>
   </div>
 </div>
 
 <div class="wrap">
   <div class="summary-grid">
     <div class="sum-card">
-      <h3>🏛️ 核武器① 入口伊索/观夏级雕塑展厅</h3>
-      <p>撕掉皱巴巴桌布！<strong>保留原高低宽大闻香长桌</strong>改直角绷紧哑光亚麻箱式套（0元复用且顺手闻香）+ <strong>粗陶大缸 1.8m 无毒龙柳干枝 + 15° 暖射灯剪影</strong> + 野口勇宣纸云灯。</p>
+      <h3>🏛️ 01 外护栏 1.1m 窄带画廊</h3>
+      <p>紧贴玻璃护栏放 <strong>3 套 1.2×1.4m 实木真格栅 + B1 阻燃仿宣纸窄脚（18cm）折屏</strong>（0 通电），前方留足 92cm 铺 1.0×4.2m 窄毯 + 3 画架方凳，0mm 越出大理石。</p>
     </div>
     <div class="sum-card">
-      <h3>🌊 核武器② 4.5m 波浪发光艺术游廊</h3>
-      <p>干掉培训班平直屏风！改<strong>1.85m 弧峰发光宣纸/亚麻波浪长卷屏</strong>（彻底吞没后方男女装海报）+ 3 座错落画廊画架 + 树影光斑，严守 1.1m 木地板红线。</p>
+      <h3>🌿 02 正门主白柱 &amp; 内区 3.2m 平顶</h3>
+      <p>原双长桌换 <strong>300g 纯哑光米白箱式桌套</strong> + 65–70cm 侘寂大花瓶插 1.8m 无毒龙柳 + 15° 暖射灯；平顶走原导轨免破顶挂 <strong>2 盏 B1 阻燃野口勇大云灯</strong> + 机械防坠纱幔。</p>
     </div>
     <div class="sum-card">
-      <h3>🧪 核武器③ 精油植物炼金术闻香台</h3>
-      <p>告别药房货架！严格<strong>40% 画廊留白 + 天然洞石托盘 + 3 只玻璃钟形闻香罩（Cloche）</strong> + 暖雾扩香仪，让客人忍不住伸手掀罩闻香。</p>
+      <h3>🧪 03 C 位精油闻香吧</h3>
+      <p>观音桥机器封边 <strong>1.8cm 浅橡木成型盖板</strong>；前排 2 组低阶木托<strong>敞开摆 12–16 瓶主力纯精油</strong>方便客人随手试闻涂抹 + 后排 3 只 Ø15×H25cm 大号钟罩，留白 35%。</p>
     </div>
     <div class="sum-card">
-      <h3>🍃 核武器④ 流光树影禅意暖茶亭</h3>
-      <p>加 1 颗 ¥38 <strong>暖光竹影/树影投影灯</strong>打在白百褶帘与实木茶桌上 + 双长凳奶白软坐垫 + 无明火暖茶壶 + 复用音箱播林间声景，四感沉浸坐满 8 分钟。</p>
+      <h3>🍵 04 茶桌 &amp; 后区静音收口</h3>
+      <p>茶桌 4 块 <strong>50D 4cm 厚粗亚麻坐垫</strong> + 0 明火保温壶 + 水波纹射灯斜打熨平白百褶帘；艾灸床放 <strong>1.8×2.0m B1 阻燃四折落地屏风</strong>挡粉橱窗；扶梯角 0 粘胶轻收纳。</p>
     </div>
   </div>
 
-  <!-- 1:50 平面施工图 -->
+  <!-- 1. 全店全景与分区域实景漫游视频 -->
+  <section class="zone-card" id="videos">
+    <div class="zone-head">
+      <h2>🎬 全店 10 视角实景漫游视频 + 4 大核心区域短片（100% 忠实还原设计图）</h2>
+      <span class="zone-tag hot">手机微信免翻墙秒播 · 零 AI 变形走样</span>
+    </div>
+    <div class="zone-desc">
+      以下视频 <strong>100% 基于 V10.4 过考最终效果图制作</strong>，像素级忠实还原每一处材质、灯光与动线比例，点击即可在手机或电脑全屏播放。
+    </div>
+    <div class="video-hero-wrap">
+      <video controls playsinline preload="metadata" poster="assets/14_v10_02_entrance_aesop_gallery.jpg">
+        <source src="assets/video_full_tour.mp4" type="video/mp4">
+        您的浏览器不支持视频播放。
+      </video>
+    </div>
+    <div class="video-grid">
+      <div class="vid-item">
+        <video controls playsinline preload="metadata" poster="assets/13_v10_01_front_gallery_wave.jpg">
+          <source src="assets/video_z1_gallery.mp4" type="video/mp4">
+        </video>
+        <div class="vid-cap">
+          <h4>区域 01｜外护栏 1.1m 窄带亲子画廊</h4>
+          <p>实木真格栅 B1 折屏 + 3 座大画架方凳 + 仿剑麻窄毯（¥830）</p>
+        </div>
+      </div>
+      <div class="vid-item">
+        <video controls playsinline preload="metadata" poster="assets/14_v10_02_entrance_aesop_gallery.jpg">
+          <source src="assets/video_z2_entrance.mp4" type="video/mp4">
+        </video>
+        <div class="vid-cap">
+          <h4>区域 02｜正门主白柱 &amp; 内区 3.2m 平顶</h4>
+          <p>箱式桌套 + 龙柳大缸 + 导轨零破顶野口勇大云灯（¥585）</p>
+        </div>
+      </div>
+      <div class="vid-item">
+        <video controls playsinline preload="metadata" poster="assets/15_v10_03_oil_alchemy_bar.jpg">
+          <source src="assets/video_z3_oil_bar.jpg" type="video/mp4">
+        </video>
+        <div class="vid-cap">
+          <h4>区域 03｜C 位精油闻香吧（核心成交位）</h4>
+          <p>浅橡木成型盖板 + 前排敞开 12–16 瓶 + 后排 3 只大钟罩（¥490）</p>
+        </div>
+      </div>
+      <div class="vid-item">
+        <video controls playsinline preload="metadata" poster="assets/16_v10_04_tea_shadow_sanctuary.jpg">
+          <source src="assets/video_z6_tea_table.jpg" type="video/mp4">
+        </video>
+        <div class="vid-cap">
+          <h4>区域 04｜禅意暖茶桌与水波纹光影区</h4>
+          <p>4 块 50D 粗亚麻坐垫 + 0 明火保温壶 + 熨平白帘（¥330）</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. 12项完整购买与施工交互卡片 -->
+  <section class="zone-card" id="bom12">
+    <div class="zone-head">
+      <h2>🛒 ¥2,980 完整 12 项购买清单（作用性 · 设计方向 · 安装方式 · 注意事项）</h2>
+      <span class="zone-tag hot">1688 ¥1,010 + 重庆本地 ¥570 + 拼多多 ¥1,400 = ¥2,980</span>
+    </div>
+    <div class="zone-desc">
+      全店 12 项逐元对齐真实行情，含同城货拉拉与防坠五金，无隐性漏项；闲鱼重庆同城若刷到画架/大花瓶可再省 ¥100–¥180，刷不到也绝不超 ¥3,000。
+    </div>
+    <div class="bom-grid">
+      <div class="bom-card hl">
+        <div class="bom-top"><div class="bom-title">01｜实木真格栅 + B1 阻燃仿宣纸窄脚折屏 × 3 套</div><div class="bom-price">¥395</div></div>
+        <div class="bom-sub">1688 曹县木业源头厂含运 ｜ 01 外护栏 1.1m 窄带</div>
+        <ul class="bom-list">
+          <li><strong>作用性：</strong>彻底挡住外护栏背后对面店铺杂乱海报，把窄带变成独立温暖画廊背景。</li>
+          <li><strong>设计方向：</strong>真立体实木格栅 + 半透仿宣纸（1.2×1.4m，窄脚 18cm），折成柔和弧形。</li>
+          <li><strong>安装方式：</strong>距玻璃护栏 2cm 独立落地摆放，0 打孔、0 通电、0 地面电线。</li>
+          <li class="warn-li"><strong>注意事项：</strong>拍前锁 B1 阻燃报告；前方留足 92cm 摆画架方凳，0mm 越出大理石线。</li>
+        </ul>
+      </div>
+      <div class="bom-card">
+        <div class="bom-top"><div class="bom-title">02｜落地实木大画架 × 3 + 原木方凳 × 3 + 范画画材</div><div class="bom-price">¥290</div></div>
+        <div class="bom-sub">拼多多源头厂兜底（闲鱼同城可再省 ¥40–60） ｜ 01 外护栏画廊角</div>
+        <ul class="bom-list">
+          <li><strong>作用性：</strong>吸引带娃父母与路人 3 秒驻足，把过路客变成 10 分钟以上自然停留。</li>
+          <li><strong>设计方向：</strong>原木画架配 3 套原木框植物水彩范画 + 胡桃木 A 字牌，打造自然美学画室感。</li>
+          <li><strong>安装方式：</strong>在折屏前方 92cm 木地板区舒展排开，方凳靠内摆放不挡通道。</li>
+          <li class="warn-li"><strong>注意事项：</strong>画架高 ≥1.45m（禁迷你架）；画材带 EN71 无毒标；主通道净宽 ≥1,200mm。</li>
+        </ul>
+      </div>
+      <div class="bom-card">
+        <div class="bom-top"><div class="bom-title">03｜仿剑麻防水防滑过道窄毯（1.0m × 4.2m）</div><div class="bom-price">¥145</div></div>
+        <div class="bom-sub">拼多多源头厂店包邮定制 ｜ 01 外护栏地面</div>
+        <ul class="bom-list">
+          <li><strong>作用性：</strong>物理框定亲子画廊边界、提升脚感温度，防止颜料滴落弄脏原地板。</li>
+          <li><strong>设计方向：</strong>天然浅麻色加密菠萝圈肌理，四边机器锁边，与浅橡木/奶白自然融合。</li>
+          <li><strong>安装方式：</strong>沿木地板内侧平铺，四周贴无痕防滑胶条防卷边绊脚。</li>
+          <li class="warn-li"><strong>注意事项：</strong>先量实尺再拍，实测宽必须 ≤100cm（严守 0mm 踩出大理石公区）。</li>
+        </ul>
+      </div>
+      <div class="bom-card hl">
+        <div class="bom-top"><div class="bom-title">04｜2700K 防眩落地暖射灯 × 2 颗（15° + 水波纹）</div><div class="bom-price">¥75</div></div>
+        <div class="bom-sub">1688 中山源头厂（含插头开关+加重底座+蜂窝网） ｜ 光影核武器</div>
+        <ul class="bom-list">
+          <li><strong>作用性：</strong>1 颗打亮主白柱龙柳剪影，1 颗斜打茶桌白百褶帘水波纹，花 75 元拉满氛围。</li>
+          <li><strong>设计方向：</strong>见光不见灯，用 2700K 暖光斑取代冷白顶光，做出高级展厅明暗层次。</li>
+          <li><strong>安装方式：</strong>分别藏于大花瓶侧后方与三联矮柜底角，就近接原墙插座；外护栏 0 地面灯具。</li>
+          <li class="warn-li"><strong>注意事项：</strong>已写入物业报备单；实测 >3000K 偏白全退；严禁跨通道飞线。</li>
+        </ul>
+      </div>
+      <div class="bom-card">
+        <div class="bom-top"><div class="bom-title">05｜主白柱入口装置（箱式桌套 + 大花瓶 + 龙柳 + LED 蜡烛）</div><div class="bom-price">¥250</div></div>
+        <div class="bom-sub">拼多多 ¥215 + 重庆望海花市现挑 1.8m 粗龙柳 ¥35 ｜ 02 主白柱入口</div>
+        <ul class="bom-list">
+          <li><strong>作用性：</strong>把旧铁腿高低长桌和冷白柱改造成极简有机的自然美学打卡入口。</li>
+          <li><strong>设计方向：</strong>300g 纯哑光奶白箱式桌套遮死铁腿 + 65–70cm 侘寂大花瓶插 1.8m 粗龙柳。</li>
+          <li><strong>安装方式：</strong>量准原桌尺寸直套；大花瓶落地靠白柱放稳，礼篮/试香瓶 0 元复用门店存货。</li>
+          <li class="warn-li"><strong>注意事项：</strong>桌套 ≥300g 不透腿；花瓶买破损包赔；严禁买绿萝/尤加利/马醉木/琴叶榕。</li>
+        </ul>
+      </div>
+      <div class="bom-card">
+        <div class="bom-top"><div class="bom-title">06｜内区 3.2m 平顶（B1 野口勇大云灯 × 2 + 双色纱幔 + 吊幅）</div><div class="bom-price">¥335</div></div>
+        <div class="bom-sub">1688 云灯转接头 ¥200 + 拼多多 B1 纱幔吊幅 ¥135 ｜ 02 内区平顶</div>
+        <ul class="bom-list">
+          <li><strong>作用性：</strong>柔化生硬平顶与冷感空间，远处即可看到温暖发光大云灯与轻盈纱幔。</li>
+          <li><strong>设计方向：</strong>45–50cm B1 阻燃野口勇大云灯 + 奶白/浅豆绿波浪纱幔 +「静美心流·芳香舒缓」吊幅。</li>
+          <li><strong>安装方式：</strong>云灯走原短导轨转接头零破顶拧装；纱幔用轨道金属防坠夹机械固定。</li>
+          <li class="warn-li"><strong>注意事项：</strong>禁仅靠 3M 胶粘乳胶漆顶；距烟感喷淋严格 ≥50cm；外挑空 0 吊物；全套附 B1 证明。</li>
+        </ul>
+      </div>
+      <div class="bom-card hl">
+        <div class="bom-top"><div class="bom-title">07｜C 位精油闻香吧（成型盖板 + 大钟罩 + 阶梯托 + 洞石 + 灯带）</div><div class="bom-price">¥490</div></div>
+        <div class="bom-sub">观音桥本地成型盖板 ¥260 + 1688 ¥115 + 拼多多 ¥115 ｜ 03 精油中岛</div>
+        <ul class="bom-list">
+          <li><strong>作用性：</strong>解放深棕主柜，前排敞开 12–16 瓶主力纯精油方便随手试闻/涂抹体验，后排 3 钟罩拉满质感。</li>
+          <li><strong>设计方向：</strong>1.8cm 浅橡木成型包框盖板 + 3cm 毛边洞石（托现有扩香仪）+ 35% 留白。</li>
+          <li><strong>安装方式：</strong>本地商家机器封边成型交付直套（禁手拼）；仅核实有地插时装 3m 铝槽 COB 暖带（无则取消省 ¥55）。</li>
+          <li class="warn-li"><strong>注意事项：</strong>钟罩死卡 Ø15×H25cm 大号厚木底+破损包赔；灯带必配铝槽散热，禁跨通道飞线。</li>
+        </ul>
+      </div>
+      <div class="bom-card">
+        <div class="bom-top"><div class="bom-title">08｜扶梯躺椅角轻收纳（加厚前开鞋箱 × 3 + 鞋架张力短帘）</div><div class="bom-price">¥40</div></div>
+        <div class="bom-sub">拼多多包邮凑单 ｜ 04 扶梯躺椅角（轻清场复用法）</div>
+        <ul class="bom-list">
+          <li><strong>作用性：</strong>彻底清零 9 个杂乱鞋盒与散落运动鞋，让最里侧角落瞬间整洁体面。</li>
+          <li><strong>设计方向：</strong>统一前开鞋箱 + 棉麻短帘遮丑，盖毯/抱枕复用门店存货，不买廉价假屏风。</li>
+          <li><strong>安装方式：</strong>张力杆撑在原鞋架内框挂短帘，前开鞋箱叠放整齐。</li>
+          <li class="warn-li"><strong>注意事项：</strong>绝对严禁在扶梯铝塑外包板打胶、贴魔术贴或粘滑轨。</li>
+        </ul>
+      </div>
+      <div class="bom-card">
+        <div class="bom-top"><div class="bom-title">09｜艾灸床静音区（1.8×2.0m B1 阻燃四折屏风 + 床品 + 4 藤筐）</div><div class="bom-price">¥310</div></div>
+        <div class="bom-sub">1688 B1 阻燃金属框屏风 ¥225 + 拼多多床品藤筐 ¥85 ｜ 04 艾灸床静音区</div>
+        <ul class="bom-list">
+          <li><strong>作用性：</strong>不破顶稳稳挡死对面粉色橱窗，同时 4 只同色带盖藤筐收净书架与水吧杂物。</li>
+          <li><strong>设计方向：</strong>金属框白亚麻四折屏风 + 奶白棉麻床罩 + 浅豆绿华夫格床尾巾，静音舒缓。</li>
+          <li><strong>安装方式：</strong>落地微折角独立站稳，0 破顶、0 粘扶梯；先 0 元关闸上方蓝白灯箱墙。</li>
+          <li class="warn-li"><strong>注意事项：</strong>屏风拍前核验 B1 阻燃报告；4 只藤筐同店同色买齐无色差。</li>
+        </ul>
+      </div>
+      <div class="bom-card">
+        <div class="bom-top"><div class="bom-title">10｜双联黑架 B1 背板 + 45° 护甲角（雪弗板 + 椅套 + 压线槽）</div><div class="bom-price">¥180</div></div>
+        <div class="bom-sub">观音桥图文现裁 B1 雪弗板 ¥135 + 拼多多椅套电工 ¥45 ｜ 05 黑架护甲区</div>
+        <ul class="bom-list">
+          <li><strong>作用性：</strong>遮挡透底黑架背框提升陈列高级感，同时把芭比粉护甲椅统一为柔和奶白。</li>
+          <li><strong>设计方向：</strong>5mm 浅橡木纹雪弗板背板 + 下架 40% 杂货留白；荧光绿竖灯箱 0 元关闸。</li>
+          <li><strong>安装方式：</strong>背板用强力磁吸条 + 尼龙扎带卡扣固定，普通店员徒手无电钻 10 分钟装稳。</li>
+          <li class="warn-li"><strong>注意事项：</strong>雪弗板附 B1 阻燃证明；排插用国标 3C 公牛儿童安全门款，电线全程走圆弧压线槽。</li>
+        </ul>
+      </div>
+      <div class="bom-card hl">
+        <div class="bom-top"><div class="bom-title">11｜禅意暖茶桌套组（定制 50D 坐垫 × 4 + 短茶席 + 充电灯 + 茶具）</div><div class="bom-price">¥330</div></div>
+        <div class="bom-sub">拼多多源头厂店包邮定制（背后三联白帘 0 元熨平复用） ｜ 06 禅意茶桌</div>
+        <ul class="bom-list">
+          <li><strong>作用性：</strong>解决硬木长凳坐不住的痛点，让客人舒服坐下喝杯热茶、自然坐满 8 分钟以上。</li>
+          <li><strong>设计方向：</strong>4 块 85cm×4cm 粗亚麻防滑坐垫 + 灰绿短茶席 + 百褶充电灯 + 保温玻璃壶/粗陶杯。</li>
+          <li><strong>安装方式：</strong>量准长凳实尺定制坐垫；背后三联矮柜白百褶帘用挂烫机 0 元熨平复用。</li>
+          <li class="warn-li"><strong>注意事项：</strong>坐垫实测厚 ≥3.8cm；茶席垂边 ≤15cm 防拉拽；彻底 0 明火 0 插电炉，22:00 断电。</li>
+        </ul>
+      </div>
+      <div class="bom-card">
+        <div class="bom-top"><div class="bom-title">12｜重庆同城货拉拉 + 机械防坠五金包 + 易碎险</div><div class="bom-price">¥140</div></div>
+        <div class="bom-sub">同城货拉拉 ¥85 + 本地五金与保险 ¥55 ｜ 零隐性漏算收口</div>
+        <ul class="bom-list">
+          <li><strong>作用性：</strong>一次运回成型盖板、B1 雪弗板与 1.8m 龙柳，并配齐防坠挂钩/磁吸条/扎带/WAGO 端子。</li>
+          <li><strong>设计方向：</strong>把运费、五金与破损险全额计入 ¥2,980 总账，杜绝后期隐性超支。</li>
+          <li><strong>安装方式：</strong>预约商场货梯集中拉货；顶面纱幔务必用机械挂钩固定。</li>
+          <li class="warn-li"><strong>注意事项：</strong>核验大板边角零磕碰再卸货；玻璃钟罩与大花瓶必勾破损包赔。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="redline-grid">
+      <div class="rl-box">
+        <h4>⚠️ 消防与结构硬红线</h4>
+        <ul>
+          <li>大型立面/顶面（01/06/09/10）100% 附 GB 8624 B1 阻燃证明。</li>
+          <li>零破顶、零粘扶梯外包板；顶纱机械防坠，距烟感喷淋 ≥50cm。</li>
+          <li>主通道净宽 ≥1,200mm；外护栏 0mm 越出 1.1m 木地板边界。</li>
+        </ul>
+      </div>
+      <div class="rl-box">
+        <h4>⚡ 用电与 0 明火死锁</h4>
+        <ul>
+          <li>外护栏儿童区 0 通电、0 地面电线；严禁跨主通道飞线。</li>
+          <li>COB 灯带必配铝槽散热；精油中岛无地插则取消灯带。</li>
+          <li>茶桌彻底 0 明火 0 插电炉，全店严守 22:00 闭店人走断电。</li>
+        </ul>
+      </div>
+      <div class="rl-box ok">
+        <h4>✅ 下单 4 凭证 &amp; 48h 先置闸</h4>
+        <ul>
+          <li>必须先完成 48h 0元清场 16 项 + 量 4 实尺 + 拍中岛地插 + 物业签报备单。</li>
+          <li>全店统一 2700K 暖黄光；无毒植物仅留发财树与干枝龙柳。</li>
+          <li>定制品拍前必看面料小样/卷尺实拍，玻璃大件勾破损包赔。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 3600px 超清购买与施工全景长图 -->
+  <section class="zone-card" id="buying-poster">
+    <div class="zone-head">
+      <h2>🖼️ V10.4 完整购买与施工全景长图（可直接保存发微信 / 下载矢量 PDF）</h2>
+      <span class="zone-tag">纯矢量零糊字排印 · 点击按钮可下载 PDF</span>
+    </div>
+    <div class="guide-actions">
+      <a class="btn-link" href="assets/22_v104_buying_guide.jpg" target="_blank">🔍 新窗口打开高清长图（长按保存）</a>
+      <a class="btn-link outline" href="assets/v104_buying_guide.pdf" target="_blank">📄 下载纯矢量印刷级 PDF</a>
+    </div>
+    <img class="plan-img" loading="lazy" src="assets/22_v104_buying_guide.jpg" alt="V10.4 完整购买与施工全景图">
+  </section>
+
+  <!-- 4. 1:50 平面施工图 -->
   <section class="zone-card" id="plan150">
     <div class="zone-head">
-      <h2>📐 全店 8 区 V8 重炮 1:50 平面动线与施工点位总图</h2>
-      <span class="zone-tag">已校 1.1m 窄带 · 扶梯弯轨白纱 · 艾灸床双纱舱 · 烟感 ≥50cm</span>
+      <h2>📐 全店 8 区 1:50 平面动线与安全点位总图</h2>
+      <span class="zone-tag">1.1m 窄带 · 烟感 ≥50cm · 主通道 ≥1,200mm</span>
     </div>
-    <div class="zone-desc">现场施工放样唯一总图（桌面另有 <strong>01_1比50手绘级平面动线与安全点位图.pdf</strong> 可直接 A3 打印贴墙）。</div>
-    <img class="plan-img" src="assets/01_01_1_50.jpg" alt="V8 1:50 平面施工图">
+    <div class="zone-desc">现场放样与动线总图：直观对照 10 个视角在 4 楼开放式岛厅中的具体位置。</div>
+    <img class="plan-img" loading="lazy" src="assets/01_01_1_50.jpg" alt="1:50 平面施工图">
   </section>
 
-  <!-- 01 护栏窄带全宽拉满 -->
+  <!-- 5. 10 个角度前后滑动对比 -->
   <section class="zone-card" id="z1">
     <div class="zone-head">
-      <h2>01｜外侧玻璃护栏 1.1m 窄带「V10 发光波浪宣纸艺术游廊」（100% 吞没后方海报！）</h2>
-      <span class="zone-tag hot">V10 十万美元级 · 4.5m 波浪弧峰发光长卷屏 · 3画架错落画廊 · 0踩大理石</span>
+      <h2>01｜外侧玻璃护栏 1.1m 窄带「亲子美学画廊」</h2>
+      <span class="zone-tag hot">3 套 1.2×1.4m B1 实木真格栅窄脚折屏（0 通电）· 0mm 越大理石</span>
     </div>
     <div class="zone-desc">
-      <strong>V10 艺术跃迁</strong>：彻底告别培训班地推平直木框屏！贴护栏全宽拉满 <strong>4.5m×1.85m 弧峰发光宣纸/亚麻波浪艺术屏（底部 2700K 暖带洗亮）</strong>，以隈研吾式有机曲线 100% 吞没背后男女装大海报；严贴木地板铺 <strong>1.0×4.2m 窄剑麻毯</strong>（0mm 踩出大理石），错落摆开 3 座实木画架 + 3 小木凳 + 「小小画家 少儿美学」胡桃木落地牌；外挑空 7–8m 严禁假天幕。
+      <strong>V10.4 落地做法</strong>：紧贴玻璃护栏（距玻璃 2cm）放 <strong>3 套 1.2×1.4m 实木真格栅 + B1 阻燃仿宣纸窄脚（18cm）独立折屏</strong>（折成柔和弧形、0 通电、0 地面电线）；前方 92cm 木地板铺 <strong>1.0×4.2m 仿剑麻防水防滑窄毯</strong> + 3 座实木大画架 + 3 原木方凳 + EN71 画材 + 胡桃木 A 字牌。
     </div>
     <div class="compare-stage" data-compare>
-      <img class="after-img" loading="lazy" src="assets/13_v10_01_front_gallery_wave.jpg" alt="V10改造后">
+      <img class="after-img" loading="lazy" src="assets/13_v10_01_front_gallery_wave.jpg" alt="改造后">
       <div class="before-clip"><img loading="lazy" src="assets/12_before_v3_09_railing_front_wide.jpg" alt="改造前"></div>
       <div class="divider-line"></div><div class="handle-knob">⇄</div>
-      <span class="badge-corner badge-before">改造前（最新实拍 9）</span>
-      <span class="badge-corner badge-after">V10 十万美元波浪发光游廊（真 2K）</span>
+      <span class="badge-corner badge-before">改造前实拍</span>
+      <span class="badge-corner badge-after">改造后效果图</span>
     </div>
     <div class="stage-bar">
-      <span>已按你的双红箭头从左弯角拉满到右弯角，可用木地板 100% 吃满且绝不越界！</span>
+      <span>左右拖动中间圆钮，直观对比改造前后变化</span>
       <div class="stage-btns"><button data-pos="100">看改造前</button><button data-pos="50">50% 对半</button><button data-pos="0">看改造后</button></div>
     </div>
   </section>
 
-  <!-- 02 正门全景（02与03 100%同一物理空间！） -->
   <section class="zone-card" id="z2">
     <div class="zone-head">
-      <h2>02｜正门全景「V10 伊索/观夏级雕塑入口 + 龙柳大缸剪影 + 野口勇宣纸云灯」</h2>
-      <span class="zone-tag hot">V10 十万美元级视觉核弹 · 干掉酒店茶歇桌布与药房货架感！</span>
+      <h2>02｜正门全景「主白柱自然画廊 + 龙柳大缸 + 内区 3.2m 平顶野口勇大云灯」</h2>
+      <span class="zone-tag hot">原双桌换箱式套 · 原导轨零破顶挂云灯 · 轨道金属防坠纱幔</span>
     </div>
     <div class="zone-desc">
-      <strong>V10.1 同景统一</strong>：全撕白柱红牌与发财树红挂牌；<strong>右侧 0 元保留原本宽大的高低闻香长桌</strong>，改直角绷紧哑光米白亚麻箱式套（遮死铁腿、零杂乱褶皱、留足 40% 开放试香区）+ 右侧立<strong>侘寂粗陶大缸插 1.8m 无毒龙柳干枝</strong>投出白柱枝影；<strong>中左 C 位精油柜前彻底清空</strong>（无白箱、无地上小盆栽），台面浅橡木盖板 + 洞石暖雾扩香仪 + 3 只玻璃钟罩；<strong>内区 3.2m 平顶</strong>挂 2 盏野口勇宣纸云灯 + 纱幔 + 「<strong>静美心流 · 芳香舒缓</strong>」吊幅；<strong>左侧绿灯箱关闸</strong>。与 03 近景 100% 同一物理空间！
+      <strong>V10.4 落地做法</strong>：撕掉白柱红牌；原高低长桌换 <strong>300g 纯哑光米白箱式桌套</strong>；右侧立 65–70cm 侘寂大花瓶插 1.8m 无毒粗龙柳 + 15° 防眩暖射灯；内区 3.2m 平顶走原导轨免破顶挂 <strong>2 盏 B1 阻燃野口勇大云灯</strong> + 机械防坠双色波浪纱幔 +「静美心流·芳香舒缓」吊幅；左侧荧光绿灯箱 0 元关闸。
     </div>
     <div class="compare-stage" data-compare>
-      <img class="after-img" loading="lazy" src="assets/14_v10_02_entrance_aesop_gallery.jpg" alt="V10改造后">
+      <img class="after-img" loading="lazy" src="assets/14_v10_02_entrance_aesop_gallery.jpg" alt="改造后">
       <div class="before-clip"><img loading="lazy" src="assets/10_before_v3_06_entrance_wide_oil.jpg" alt="改造前"></div>
       <div class="divider-line"></div><div class="handle-knob">⇄</div>
-      <span class="badge-corner badge-before">改造前（最新实拍 6）</span>
-      <span class="badge-corner badge-after">V10 伊索/观夏雕塑入口（真 2K）</span>
+      <span class="badge-corner badge-before">改造前实拍</span>
+      <span class="badge-corner badge-after">改造后效果图</span>
     </div>
     <div class="stage-bar">
-      <span>核对：右侧错落双桌、中左深棕实木精油岛台、顶面波浪纱帘+2藤编灯+静美心流吊幅、关停绿灯箱全部严丝合缝！</span>
+      <span>与 03 精油闻香吧近景 100% 同一物理空间</span>
       <div class="stage-btns"><button data-pos="100">看改造前</button><button data-pos="50">50% 对半</button><button data-pos="0">看改造后</button></div>
     </div>
   </section>
 
-  <!-- 03 精油岛台近景（与02 100%同一物理空间！） -->
   <section class="zone-card" id="z3">
     <div class="zone-head">
-      <h2>03｜入口 C 位「V10 东方植物炼金术嗅觉展台」近景（告别药房货架感！）</h2>
-      <span class="zone-tag hot">V10 十万美元级 · 40% 留白 + 洞石托盘 + 玻璃钟形闻香罩 + 野口勇云灯</span>
+      <h2>03｜入口 C 位「精油闻香吧」近景（敞开随手试闻涂抹 + 35% 留白）</h2>
+      <span class="zone-tag hot">观音桥成型浅橡木盖板 · 前排 12–16 瓶主力油 · 后排 3 只大钟罩</span>
     </div>
     <div class="zone-desc">
-      <strong>V10 艺术跃迁</strong>：复用现深棕矮柜暗仓 + 浅橡木实木台面盖板，严格留出 <strong>40% 美术馆留白</strong>：左侧天然洞石托盘配暖雾粗陶扩香仪，中右以低阶原木座分组陈列琥珀精油瓶 + <strong>3 只透明玻璃钟形闻香罩（Cloche）</strong> + 胡桃木「助眠 / 舒缓 / 活力 / 亲子温和」4 区中文卡；正上方错落垂挂 2 盏野口勇宣纸暖云灯，背墙双联黑架打 2700K 暖光。
+      <strong>V10.4 落地做法</strong>：撤掉矮白箱解放深棕主柜；套盖 <strong>1.8cm 浅橡木生态板成型盖板</strong>；左端摆 3cm 毛边洞石托起现有扩香仪；前排 2 组低阶木托<strong>敞开摆 12–16 瓶主力纯精油</strong>（配试香纸筒与友好体验卡，方便随手试闻/涂抹体验）+ 后排 3 只 Ø15×H25cm 厚木底玻璃钟罩；核实有地插时再加 3m 铝槽 COB 暖带。
     </div>
     <div class="compare-stage portrait" data-compare>
-      <img class="after-img" loading="lazy" src="assets/15_v10_03_oil_alchemy_bar.jpg" alt="V10改造后">
+      <img class="after-img" loading="lazy" src="assets/15_v10_03_oil_alchemy_bar.jpg" alt="改造后">
       <div class="before-clip"><img loading="lazy" src="assets/11_before_v3_07_oil_island_closeup.jpg" alt="改造前"></div>
       <div class="divider-line"></div><div class="handle-knob">⇄</div>
-      <span class="badge-corner badge-before">改造前（最新实拍 7）</span>
-      <span class="badge-corner badge-after">V10 植物炼金术闻香台（真 2K）</span>
+      <span class="badge-corner badge-before">改造前实拍</span>
+      <span class="badge-corner badge-after">改造后效果图</span>
     </div>
     <div class="stage-bar">
-      <span>所有物件（实木盖板/阶梯/灯带/中文卡槽）全部实价写入 ¥3,000 采购表第 05–07 项，绝不画买不起的假定制柜</span>
+      <span>台面 70% 库存收进底层暗仓，既高级又敢伸手</span>
       <div class="stage-btns"><button data-pos="100">看改造前</button><button data-pos="50">50% 对半</button><button data-pos="0">看改造后</button></div>
     </div>
   </section>
 
-  <!-- 04 中段双联黑架 -->
   <section class="zone-card" id="z4">
     <div class="zone-head">
-      <h2>04｜中段「有机精品系列·双联黑架」&amp; 撤除霍金斯能量图 / 去芭比粉</h2>
-      <span class="zone-tag">本地裁切浅原木 KT 硬背板 + 24V COB 暖光带</span>
+      <h2>04｜中段「有机精品系列 · 双联黑架」&amp; 撤除杂乱标牌</h2>
+      <span class="zone-tag">观音桥 B1 5mm 浅橡木雪弗板背板 · 磁吸条+扎带免电钻装稳</span>
     </div>
     <div class="zone-desc">
-      <strong>动作与固定方式</strong>：撤除左墙「霍金斯能量等级表」，芭比粉绒椅套奶白全包分体套、粉烤灯藏藤编盒；拆掉彩旗与黄色「无火艾灸」卡通牌；<strong>黑架背面怎么挡：</strong>找本地图文店/建材店裁 2 块与黑架顶沿齐平的 <strong>5mm 加厚硬质雪弗板（正面哑光浅橡木纹、背面纯白）或 3mm 浅橡木衣柜背板</strong>，用 3M 泡棉胶定位 + 背面边沿拧 8 颗小自攻短螺丝锁死在黑架背框上（双面好看、稳固不晃），每格打 24V COB 暖光，留白 40% 陈列有机精品系列与沃伦勒夫（对外合规仅称「圆形嵌件」）。
+      <strong>V10.4 落地做法</strong>：撤除霍金斯能量等级表、彩旗与黄卡通牌，下架 40% 杂货留白；观音桥图文现裁 <strong>B1 级阻燃 5mm 浅橡木纹雪弗板背板</strong>，用强力磁吸条 + 尼龙扎带徒手 10 分钟卡扣装稳在黑架背框上，免电钻、双面清爽。
     </div>
     <div class="compare-stage" data-compare>
       <img class="after-img" loading="lazy" src="assets/17_v7_04_mid_shelf_nail.jpg" alt="改造后">
       <div class="before-clip"><img loading="lazy" src="assets/09_before_v3_04_mid_shelf_nail.jpg" alt="改造前"></div>
       <div class="divider-line"></div><div class="handle-knob">⇄</div>
-      <span class="badge-corner badge-before">改造前（最新实拍 4）</span>
-      <span class="badge-corner badge-after">V8 有机精品展龛</span>
+      <span class="badge-corner badge-before">改造前实拍</span>
+      <span class="badge-corner badge-after">改造后效果图</span>
     </div>
     <div class="stage-bar">
-      <span>顶部无缝衔接内区 3.2m 奶白豆绿波浪纱帘与藤编暖吊灯</span>
+      <span>免电钻徒手安装，10 分钟拉齐货架质感</span>
       <div class="stage-btns"><button data-pos="100">看改造前</button><button data-pos="50">50% 对半</button><button data-pos="0">看改造后</button></div>
     </div>
   </section>
 
-  <!-- 05 45度妈妈护甲 -->
   <section class="zone-card" id="z5">
     <div class="zone-head">
-      <h2>05｜左侧「2 位妈妈无味护甲 / 穿戴甲角」（45° 看娃 + 儿童安全供电）</h2>
-      <span class="zone-tag">公牛儿童安全门插板 + 浅木圆弧防绊倒压线槽</span>
+      <h2>05｜左侧「45° 看娃无味护甲角」（去荧光绿灯箱 + 奶白椅套）</h2>
+      <span class="zone-tag">3C 公牛儿童安全门插板 + 浅木圆弧防绊倒压线槽</span>
     </div>
     <div class="zone-desc">
-      <strong>动作</strong>：撤除黄细腿椭圆桌与霍金斯图；荧光绿竖灯箱直接店内关闸（省 ¥60 贴膜钱）；芭比粉椅套奶白弹力套，粉烤灯用完进带盖藤编盒；沿墙贴浅木色圆弧压线槽接公牛儿童安全门插板至 45° 看娃护甲桌底，严禁跨主通道飞线。
+      <strong>V10.4 落地做法</strong>：撤走黄细腿椭圆茶几，荧光绿竖灯箱 0 元关闸；2 张亮粉椅套奶白弹力全包套；配国标 3C 公牛儿童安全门插板，电线全程走浅木色圆弧压线槽沿墙走，严禁跨通道飞线。
     </div>
     <div class="compare-stage portrait" data-compare>
       <img class="after-img" loading="lazy" src="assets/20_v9_05_nail_clean.jpg" alt="改造后">
       <div class="before-clip"><img loading="lazy" src="assets/06_before_v2_08_nail.jpg" alt="改造前"></div>
       <div class="divider-line"></div><div class="handle-knob">⇄</div>
-      <span class="badge-corner badge-before">改造前（通道实拍）</span>
-      <span class="badge-corner badge-after">终版护甲角（熄绿灯+去沙漏+后方藏鞋帘）</span>
+      <span class="badge-corner badge-before">改造前实拍</span>
+      <span class="badge-corner badge-after">改造后效果图</span>
     </div>
     <div class="stage-bar">
-      <span>2 位妈妈无味纯护理/穿戴甲，抬头 45° 一眼看清孩子在前端画画</span>
+      <span>妈妈护甲抬头 45° 就能看见孩子在前端画画</span>
       <div class="stage-btns"><button data-pos="100">看改造前</button><button data-pos="50">50% 对半</button><button data-pos="0">看改造后</button></div>
     </div>
   </section>
 
-  <!-- 06 暖茶壶+软坐垫茶桌 -->
   <section class="zone-card" id="z6">
     <div class="zone-head">
-      <h2>06｜外侧中庭「V10 流光树影禅意暖茶亭」（¥38 树影光斑封神！）</h2>
-      <span class="zone-tag hot">V10 十万美元级 · 零假吊灯 + 午后树影投影 + 双长凳软坐垫 + 粗陶单枝花</span>
+      <h2>06｜外侧中庭「禅意暖茶桌」（50D 粗亚麻坐垫 + 水波纹白帘光影）</h2>
+      <span class="zone-tag hot">4 块 85cm×4cm 坐垫 · 0 明火保温壶 · 三联白帘 0 元熨平复用</span>
     </div>
     <div class="zone-desc">
-      <strong>V10 艺术跃迁</strong>：清走冷蓝桌旗与杂物；铺短垂边（≤15cm）奶白豆绿棉麻茶席 + 双侧长凳奶白防滑软坐垫；<strong>点睛之笔：用 1 颗 ¥38 暖光竹影/树影投影射灯</strong>在三联白百褶帘与实木茶桌上投出缓缓摇曳的午后林间光斑，配 2700K 百褶充电暖灯 + 无明火暖光玻璃茶壶 + 粗陶单枝花器 + 胡桃木价目座，100% 真实保留外挑空 7–8m 顶部无任何假吊灯！
+      <strong>V10.4 落地做法</strong>：清走冷蓝桌旗与柱背黄纸箱；定制 <strong>4 块 85cm×4cm 50D 高密度粗亚麻防滑坐垫</strong> + 灰绿边短垂（≤15cm）茶席 + 原木百褶充电灯 + <strong>0 明火双层保温玻璃壶</strong>/粗陶杯/胡桃木盘牌；矮柜底角藏 1 颗水波纹防眩射灯斜打熨平的三联白百褶帘。
     </div>
     <div class="compare-stage" data-compare>
-      <img class="after-img" loading="lazy" src="assets/16_v10_04_tea_shadow_sanctuary.jpg" alt="V10改造后">
+      <img class="after-img" loading="lazy" src="assets/16_v10_04_tea_shadow_sanctuary.jpg" alt="改造后">
       <div class="before-clip"><img loading="lazy" src="assets/04_before_06_tea.jpg" alt="改造前"></div>
       <div class="divider-line"></div><div class="handle-knob">⇄</div>
-      <span class="badge-corner badge-before">改造前（原实拍）</span>
-      <span class="badge-corner badge-after">V10 流光树影禅意茶亭（真 2K）</span>
+      <span class="badge-corner badge-before">改造前实拍</span>
+      <span class="badge-corner badge-after">改造后效果图</span>
     </div>
     <div class="stage-bar">
-      <span>同时记得把「新图 3 主白柱背面」的黄快递箱清走、电线收拢、小圆桌铺奶白棉麻布</span>
+      <span>严守外挑空 0 吊物、茶桌 0 明火、22:00 人走断电</span>
       <div class="stage-btns"><button data-pos="100">看改造前</button><button data-pos="50">50% 对半</button><button data-pos="0">看改造后</button></div>
     </div>
   </section>
 
-  <!-- 07 补齐艾灸床双纱舱! -->
   <section class="zone-card" id="z7">
     <div class="zone-head">
-      <h2>07｜艾灸床单间正面「奶白双纱疗愈舱」（本次补齐漏项！）</h2>
-      <span class="zone-tag hot">炮口③ 核心补齐 · 半窗白纱一键挡死对面 F.S House 粉女装店</span>
+      <h2>07｜艾灸床静音区（1.8×2.0m B1 阻燃落地四折屏风挡粉橱窗）</h2>
+      <span class="zone-tag hot">0 破顶独立落地 · 奶白棉麻床罩 + 浅豆绿床尾巾</span>
     </div>
     <div class="zone-desc">
-      <strong>动作（吸顶纱帘纠偏版）</strong>：针对你新图 1 艾灸床正面——① 背后左右无实体侧墙，<strong>不装窗框撑杆，直接从顶梁装免打孔吸顶滑轨 + 整幅垂坠半透奶白纱帘</strong>（与门口现有顶天白弧帘同款挂法），柔和挡死对面 `F.S House` 粉女装橱窗；② 收走羽绒服与滚轮杂凳，旧棕床换上<strong>纯哑光奶白棉麻床罩 + 浅豆绿华夫格床尾巾</strong>；③ 左侧矮架打暖光配统一藤编筐，床头配一盏暖光小灯。
+      <strong>V10.4 落地做法</strong>：艾灸床正面放 <strong>1 座 1.8m×2.0m B1 级阻燃金属框白亚麻四折落地屏风</strong>（0 破顶、0 粘扶梯稳稳挡住对面粉色橱窗）；收走羽绒服，旧棕床换纯哑光奶白棉麻床罩 + 浅豆绿华夫格床尾巾；杂物全进 4 只统一带盖仿藤筐。
     </div>
     <div class="compare-stage portrait" data-compare>
       <img class="after-img" loading="lazy" src="assets/19_v8_01_moxi_bed_front.jpg" alt="改造后">
       <div class="before-clip"><img loading="lazy" src="assets/07_before_v3_01_moxi_bed.jpg" alt="改造前"></div>
       <div class="divider-line"></div><div class="handle-knob">⇄</div>
-      <span class="badge-corner badge-before">改造前（最新实拍 1）</span>
-      <span class="badge-corner badge-after">V8 真机终版（半窗白纱+奶白豆绿床品）</span>
+      <span class="badge-corner badge-before">改造前实拍</span>
+      <span class="badge-corner badge-after">改造后效果图</span>
     </div>
     <div class="stage-bar">
-      <span>已按新图 1 同步把半窗白纱（¥55）与奶白床罩/豆绿床尾巾（¥115）全部写死进 ¥2,975 采购总表第 15 项！</span>
+      <span>不破顶不打孔，1 座 B1 阻燃落地屏风一步到位</span>
       <div class="stage-btns"><button data-pos="100">看改造前</button><button data-pos="50">50% 对半</button><button data-pos="0">看改造后</button></div>
     </div>
   </section>
 
-  <!-- 08 艾灸床侧书架 + 关蓝白灯墙 -->
   <section class="zone-card" id="z8">
     <div class="zone-head">
-      <h2>08｜艾灸床侧深棕矮书架 &amp; 彻底关闭上方刺眼蓝白广告灯箱墙</h2>
-      <span class="zone-tag hot">0 元关闸根治新图 2 重大冷白光污染源</span>
+      <h2>08｜艾灸床侧书架 &amp; 0 元关闸蓝白广告灯箱墙</h2>
+      <span class="zone-tag">0 元根治重大冷白光污染源 · 带盖藤筐统一收纳</span>
     </div>
     <div class="zone-desc">
-      <strong>动作</strong>：直接关闸关闭上方刺眼的蓝白「科技艾灸/蔬果净化液」广告灯箱墙（可用余料奶白薄亚麻遮柔）；清走红「我爱重庆」袋与黄纸箱，下层统一放带盖仿藤编筐藏杂物，顶部有机证书整齐对齐，深棕长凳铺浅豆绿亚麻坐垫。
+      <strong>V10.4 落地做法</strong>：直接关闸关闭上方刺眼的蓝白广告灯箱墙；清走红袋与黄纸箱，下层统一放带盖仿藤编筐收净杂物。
     </div>
     <div class="compare-stage" data-compare>
       <img class="after-img" loading="lazy" src="assets/18_v7_05_moxi_shelf.jpg" alt="改造后">
       <div class="before-clip"><img loading="lazy" src="assets/08_before_v3_02_moxi_shelf_lightbox.jpg" alt="改造前"></div>
       <div class="divider-line"></div><div class="handle-knob">⇄</div>
-      <span class="badge-corner badge-before">改造前（最新实拍 2）</span>
-      <span class="badge-corner badge-after">V8 关灯墙+藤筐整理</span>
+      <span class="badge-corner badge-before">改造前实拍</span>
+      <span class="badge-corner badge-after">改造后效果图</span>
     </div>
     <div class="stage-bar">
-      <span>关掉这块巨亮蓝白墙，连前面中段黑架区域都立刻高级一档</span>
+      <span>0 元关闸，整片后区立刻柔和高级一档</span>
       <div class="stage-btns"><button data-pos="100">看改造前</button><button data-pos="50">50% 对半</button><button data-pos="0">看改造后</button></div>
     </div>
   </section>
 
-  <!-- 09 最里扶梯底弯轨白纱躺椅舱! -->
   <section class="zone-card" id="z9">
     <div class="zone-head">
-      <h2>09｜最里扶梯下「弯轨整幅白纱躺椅舱 + 藏鞋帘柜」（切回第一版神级方案！）</h2>
-      <span class="zone-tag hot">砍掉笨重四折屏风省 ¥115 · 一键罩平「贵州非遗酸」大字</span>
+      <h2>09｜扶梯躺椅角（0 粘胶轻清场 + 前开鞋箱 × 3 + 张力短帘）</h2>
+      <span class="zone-tag">清零 9 个鞋盒 · 严禁粘扶梯外包板</span>
     </div>
     <div class="zone-desc">
-      <strong>动作</strong>：直接利用扶梯斜底实顶装 **3.5m 免打孔可弯静音滑轨 + 整幅垂坠半透白亚麻纱帘（¥130）**，把背后巨大的「贵州非遗酸」公区吊幅与对面商铺彻底柔化罩平，瞬间拥有高端私密面部护理舱！右侧深木鞋架下 2 层装张力杆短帘 + 3 只前开透气鞋箱清零 9 个鞋盒；躺椅搭浅豆绿盖毯/奶白抱枕，原高筒暖纸灯与小白圆桌 0 元复用。
+      <strong>V10.4 落地做法</strong>：0 元撤走 9 个杂乱鞋盒与多余灯架，鞋架下层装张力杆棉麻短帘 + 3 只加厚前开透气鞋箱（员工与客人鞋子 100% 进箱）；盖毯抱枕与高筒暖灯复用门店存货，<strong>严禁在扶梯铝塑板打胶粘轨</strong>。
     </div>
     <div class="compare-stage" data-compare>
       <img class="after-img" loading="lazy" src="assets/02_10x_03_back.jpg" alt="改造后">
       <div class="before-clip"><img loading="lazy" src="assets/03_before_04.jpg" alt="改造前"></div>
       <div class="divider-line"></div><div class="handle-knob">⇄</div>
-      <span class="badge-corner badge-before">改造前（原实拍）</span>
-      <span class="badge-corner badge-after">V8 扶梯弯轨白纱舱</span>
+      <span class="badge-corner badge-before">改造前实拍</span>
+      <span class="badge-corner badge-after">改造后清爽示意</span>
     </div>
     <div class="stage-bar">
-      <span>实装对账铁律：扶梯低斜顶直接装免打孔弯轨挂白纱，**不挂图中顶部吊灯、不加矮柜隐藏灯带**（直接复用原高筒暖纸灯），做到与 ¥3,000 采购表一分不差！</span>
+      <span>花 40 元清零鞋盒杂乱，严守 0 粘扶梯消防红线</span>
       <div class="stage-btns"><button data-pos="100">看改造前</button><button data-pos="50">50% 对半</button><button data-pos="0">看改造后</button></div>
     </div>
   </section>
 
-  <!-- 10 水吧去杂 -->
   <section class="zone-card" id="z10">
     <div class="zone-head">
-      <h2>10｜水吧操作台统一带盖藤编去杂（严守 22:00 人走断电）</h2>
-      <span class="zone-tag">全店 8 区 10 视角全部拉齐 · 零遗漏</span>
+      <h2>10｜水吧操作台统一带盖藤编去杂（22:00 人走断电）</h2>
+      <span class="zone-tag">全店 10 视角全部拉齐 · 零遗漏</span>
     </div>
     <div class="zone-desc">
-      <strong>动作</strong>：吊柜塑料打包盒全部收进统一带盖仿藤编收纳筐，换掉水槽荧光粉抹布；小烤箱与全店唯一 1 盏茶桌充电台灯严守每日闭店人走断电。
+      <strong>V10.4 落地做法</strong>：桌面零碎塑料打包盒全收进带盖仿藤筐，换掉荧光粉抹布；所有小电器与全店唯一 1 盏茶桌充电灯严守 22:00 闭店断电。
     </div>
     <div class="compare-stage" data-compare>
       <img class="after-img" loading="lazy" src="assets/21_v9_10_pantry_clean.jpg" alt="改造后">
       <div class="before-clip"><img loading="lazy" src="assets/05_before_08_pantry.jpg" alt="改造前"></div>
       <div class="divider-line"></div><div class="handle-knob">⇄</div>
-      <span class="badge-corner badge-before">改造前（原实拍）</span>
-      <span class="badge-corner badge-after">终版水吧（清霍金斯图+无尤加利+4藤编筐）</span>
+      <span class="badge-corner badge-before">改造前实拍</span>
+      <span class="badge-corner badge-after">改造后效果图</span>
     </div>
     <div class="stage-bar">
-      <span>全店 10 视角全部验齐完毕</span>
+      <span>全店 8 区 10 视角 + 12 项采购 + 视频导览全部对齐 V10.4 终版</span>
       <div class="stage-btns"><button data-pos="100">看改造前</button><button data-pos="50">50% 对半</button><button data-pos="0">看改造后</button></div>
-    </div>
-  </section>
-
-  <!-- 预算汇总 -->
-  <section class="zone-card" id="bom">
-    <div class="zone-head">
-      <h2>💰 V10 双轨精准采购总表（¥1,980 极限压榨版 vs ¥2,980 十万美元满血版）</h2>
-      <span class="zone-tag hot">脚本复算精准无误 · 桌面另附 Excel 版 CSV</span>
-    </div>
-    <div style="padding: 12px 20px 18px; overflow-x:auto;">
-      <table class="bom">
-        <thead>
-          <tr><th>区域模块</th><th>V10 十万美元降维艺术配置（1688 / 拼多多 / 闲鱼 / 观音桥本地建材）</th><th class="num">极限版(¥)</th><th class="num">满血版(¥)</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><strong>01 外护栏 4.5m 发光游廊</strong></td><td>波浪曲面发光宣纸/亚麻艺术屏(1.85m弧峰吞海报+5m暖带) + 闲鱼实木画架×3与小凳×3 + 1.0×4.2m 窄剑麻毯 + EN71画材/胡桃木落地牌</td><td class="num">¥615</td><td class="num">¥840</td></tr>
-          <tr><td><strong>01+04 光影核武器</strong></td><td>暖光树影 / 水波纹投影射灯×2（1 颗打护栏发光游廊，1 颗打茶桌白纱与木桌）</td><td class="num">¥76</td><td class="num">¥90</td></tr>
-          <tr><td><strong>02+03 雕塑入口 + 炼金闻香台</strong></td><td>原双桌利落亚麻展台套 + 侘寂粗陶大缸1.8m无毒龙柳干枝 + 15°窄光暖射灯 + 野口勇宣纸云灯×2 + 3.2m平顶纱幔/静美心流吊幅 + 浅橡木盖板/洞石托盘/玻璃钟形闻香罩×3/COB暖带</td><td class="num">¥665</td><td class="num">¥955</td></tr>
-          <tr><td><strong>04 双纱舱（扶梯 + 艾灸床）</strong></td><td>扶梯底 3.5m 弯轨整幅白纱(罩平贵州非遗酸) + 鞋架短帘/3前开鞋箱 + 艾灸床吸顶白纱(挡粉橱窗)/奶白床罩豆绿床尾巾/4藤筐 + 0元关蓝白灯箱墙</td><td class="num">¥365</td><td class="num">¥510</td></tr>
-          <tr><td><strong>05+06 黑架护甲 + 禅意暖茶亭</strong></td><td>黑架5mm雪弗板/3mm浅橡木背板 + 6m COB暖带(绿灯箱关闸) + 奶白椅套×2/压线槽 + 茶桌短茶席/双长凳软坐垫/百褶充电灯/暖光玻璃茶壶/粗陶单枝花器</td><td class="num">¥259</td><td class="num">¥585</td></tr>
-          <tr><td><strong>V10 全口径总计（100% 实采可落地）</strong></td><td><strong>极限版死守 ≤¥2,000（保 85% 灵魂）｜满血版 ≤¥3,000（100% 十万美元封神）</strong></td><td class="num">¥1,980</td><td class="num">¥2,980</td></tr>
-        </tbody>
-      </table>
     </div>
   </section>
 </div>
@@ -465,7 +727,7 @@ document.querySelectorAll('[data-compare]').forEach(stage => {
   }
   function updateFromEvent(x) { const r = stage.getBoundingClientRect(); setPos(((x - r.left) / r.width) * 100); }
   let dragging = false;
-  stage.addEventListener('pointerdown', e => { dragging = true; stage.setPointerCapture(e.pointerId); updateFromEvent(e.clientX); });
+  stage.addEventListener('pointerdown', e => { dragging = true; stage.setPointerCapture(e.pointerId); updateFromEvent(e.pointerId ? e.clientX : e.clientX); });
   stage.addEventListener('pointermove', e => { if (dragging) updateFromEvent(e.clientX); });
   stage.addEventListener('pointerup', () => { dragging = false; });
   stage.addEventListener('pointercancel', () => { dragging = false; });
